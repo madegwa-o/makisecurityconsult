@@ -38,7 +38,7 @@ export default function Home() {
       <section className="py-20 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-foreground mb-4">Our Services</h2>
+            <h2 className="text-4xl font-bold text-foreground mb-4">Our Professional Security Services</h2>
             <p className="text-xl text-neutral-gray max-w-2xl mx-auto">
               We offer a comprehensive range of security solutions tailored to your specific needs
             </p>
